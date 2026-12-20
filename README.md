@@ -1,4 +1,4 @@
-# Hi, I'm Wahyu F
+# Hi, I'm ASTRAL DEV
 
 **Software Developer | Web & App Developer | UI/UX Designer | Cybersecurity Enthusiast**
 Tegal, Indonesia
@@ -13,7 +13,7 @@ Tegal, Indonesia
 
 ## About Me
 
-I'm Wahyu F, a developer and designer from Tegal, Indonesia who enjoys turning ideas into software that works well and feels great to use.
+I'm ASTRAL DEV, a developer and designer from Tegal, Indonesia who enjoys turning ideas into software that works well and feels great to use.
 
 - **Software Development** - writing clean, maintainable code and solving real problems.
 - **Web Development** - building modern, responsive web experiences.

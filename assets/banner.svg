@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ASTRAL DEV banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F1B3D"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)" opacity="0.25"/>
+  <circle cx="1010" cy="40" r="260" fill="url(#glow1)"/>
+  <circle cx="140" cy="280" r="240" fill="url(#glow2)"/>
+
+  <rect x="64" y="46" width="196" height="30" rx="15" fill="#0F172A" stroke="#1E3A8A"/>
+  <circle cx="82" cy="61" r="4" fill="#38BDF8"/>
+  <text x="94" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2" fill="#7DD3FC">GITHUB PROFILE</text>
+
+  <text x="64" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="80" font-weight="800" letter-spacing="3" fill="url(#accent)">ASTRAL DEV</text>
+  <text x="68" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="500" fill="#CBD5E1">Software Developer  |  Web &amp; App Developer</text>
+  <text x="68" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="500" fill="#CBD5E1">UI/UX Designer  |  Cybersecurity Enthusiast</text>
+  <text x="68" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#64748B">Tegal, Indonesia  -  Always learning, always building.</text>
+
+  <g transform="translate(1040 160)">
+    <rect x="-96" y="-72" width="192" height="144" rx="20" fill="#0F172A" stroke="#1E3A8A" stroke-width="2"/>
+    <rect x="-96" y="-72" width="192" height="34" rx="20" fill="#111C3D"/>
+    <rect x="-96" y="-54" width="192" height="16" fill="#111C3D"/>
+    <circle cx="-74" cy="-55" r="5" fill="#F87171"/>
+    <circle cx="-56" cy="-55" r="5" fill="#FBBF24"/>
+    <circle cx="-38" cy="-55" r="5" fill="#34D399"/>
+    <text x="0" y="22" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="46" font-weight="700" fill="#38BDF8">&lt;/&gt;</text>
+    <rect x="-52" y="44" width="104" height="8" rx="4" fill="#1E3A8A"/>
+    <rect x="-72" y="58" width="78" height="6" rx="3" fill="#1E3A8A" opacity="0.6"/>
+  </g>
+</svg>

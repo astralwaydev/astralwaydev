@@ -75,7 +75,7 @@ I'm ASTRAL DEV, a developer and designer from Tegal, Indonesia who enjoys turnin
 
 ## Let's Connect
 
-- Portfolio: [astral-portfolio.keyfreshgmail.workers.dev](https://astral-portfolio.keyfreshgmail.workers.dev)
+- Portfolio: [portfolio.astralwaydev.workers.dev](https://portfolio.astralwaydev.workers.dev)
 - GitHub: [@astralwaydev](https://github.com/astralwaydev)
 - Source code: [astralwaydev/portfolio](https://github.com/astralwaydev/portfolio)
 

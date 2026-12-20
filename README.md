@@ -1,6 +1,6 @@
 # Hi, I'm ASTRAL DEV
 
-![ASTRAL DEV banner](assets/banner.svg)
+![ASTRAL DEV — Software Developer & UI/UX Designer](assets/banner.svg)
 
 **Software Developer | Web & App Developer | UI/UX Designer | Cybersecurity Enthusiast**
 Tegal, Indonesia

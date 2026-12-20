@@ -1,50 +1,200 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ASTRAL DEV banner">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">ASTRAL DEV — Software Developer &amp; UI/UX Designer</title>
+  <desc id="banner-desc">Paper-and-ink banner with the ASTRAL DEV wordmark and a slowly turning vermilion star, tagline, pulsing availability dot, and an animated mini cover slideshow cycling through three typographic posters.</desc>
+
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="55%" stop-color="#0F1B3D"/>
-      <stop offset="100%" stop-color="#0B1120"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#7DD3FC"/>
-      <stop offset="100%" stop-color="#818CF8"/>
-    </linearGradient>
-    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1"/>
-    </pattern>
+    <clipPath id="cover-clip">
+      <rect x="920" y="32" width="220" height="236"/>
+    </clipPath>
   </defs>
 
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <rect width="1200" height="300" fill="url(#grid)" opacity="0.25"/>
-  <circle cx="1010" cy="40" r="260" fill="url(#glow1)"/>
-  <circle cx="140" cy="280" r="240" fill="url(#glow2)"/>
+  <!-- Paper -->
+  <rect width="1200" height="300" fill="#f3efe6"/>
 
-  <rect x="64" y="46" width="196" height="30" rx="15" fill="#0F172A" stroke="#1E3A8A"/>
-  <circle cx="82" cy="61" r="4" fill="#38BDF8"/>
-  <text x="94" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2" fill="#7DD3FC">GITHUB PROFILE</text>
-
-  <text x="64" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="80" font-weight="800" letter-spacing="3" fill="url(#accent)">ASTRAL DEV</text>
-  <text x="68" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="500" fill="#CBD5E1">Software Developer  |  Web &amp; App Developer</text>
-  <text x="68" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="500" fill="#CBD5E1">UI/UX Designer  |  Cybersecurity Enthusiast</text>
-  <text x="68" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#64748B">Tegal, Indonesia  -  Always learning, always building.</text>
-
-  <g transform="translate(1040 160)">
-    <rect x="-96" y="-72" width="192" height="144" rx="20" fill="#0F172A" stroke="#1E3A8A" stroke-width="2"/>
-    <rect x="-96" y="-72" width="192" height="34" rx="20" fill="#111C3D"/>
-    <rect x="-96" y="-54" width="192" height="16" fill="#111C3D"/>
-    <circle cx="-74" cy="-55" r="5" fill="#F87171"/>
-    <circle cx="-56" cy="-55" r="5" fill="#FBBF24"/>
-    <circle cx="-38" cy="-55" r="5" fill="#34D399"/>
-    <text x="0" y="22" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="46" font-weight="700" fill="#38BDF8">&lt;/&gt;</text>
-    <rect x="-52" y="44" width="104" height="8" rx="4" fill="#1E3A8A"/>
-    <rect x="-72" y="58" width="78" height="6" rx="3" fill="#1E3A8A" opacity="0.6"/>
+  <!-- Left column: top line -->
+  <g font-family="'IBM Plex Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.5" fill="#6b6457">
+    <text x="56" y="46">SOFTWARE · DESIGN · SECURITY</text>
+    <text x="850" y="46" text-anchor="end">TEGAL, INDONESIA — GMT+7</text>
   </g>
+  <line x1="56" y1="60" x2="850" y2="60" stroke="#c2b9a6" stroke-width="1"/>
+
+  <!-- Wordmark -->
+  <text x="54" y="168" font-family="Georgia, 'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" font-size="92" font-weight="700" letter-spacing="-1" fill="#16140f">ASTRAL DEV</text>
+
+  <!-- Turning brand star -->
+  <g transform="translate(760 128)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/>
+      <g stroke="#c4451f" stroke-width="3.4" stroke-linecap="round">
+        <line x1="0" y1="-29" x2="0" y2="29"/>
+        <line x1="-29" y1="0" x2="29" y2="0"/>
+        <line x1="-20.5" y1="-20.5" x2="20.5" y2="20.5"/>
+        <line x1="20.5" y1="-20.5" x2="-20.5" y2="20.5"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Tagline -->
+  <g font-family="Georgia, 'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" font-size="24" font-style="italic" fill="#3f3b33">
+    <text x="58" y="208">Independent software developer &amp; UI/UX designer —</text>
+    <text x="58" y="236">building for web, mobile, and security.</text>
+  </g>
+
+  <!-- Footer row: availability + portfolio link -->
+  <g transform="translate(62 266.5)">
+    <circle r="4" fill="#c4451f"/>
+    <circle r="4" fill="none" stroke="#c4451f" stroke-width="1.2">
+      <animate attributeName="r" values="4;11" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.55;0" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g font-family="'IBM Plex Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.4">
+    <text x="76" y="271" fill="#16140f">OPEN TO WORK &amp; COLLABORATIONS</text>
+  </g>
+  <g font-family="'IBM Plex Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.2">
+    <text x="850" y="271" text-anchor="end" fill="#a3371a" text-decoration="underline">PORTFOLIO.ASTRALWAYDEV.WORKERS.DEV</text>
+  </g>
+
+  <!-- Animated cover card -->
+  <g clip-path="url(#cover-clip)">
+    <g transform="translate(920 32)">
+    <g>
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="0 0; 0 0; -220 0; -220 0; -440 0; -440 0; -660 0"
+        keyTimes="0; 0.2; 0.28; 0.55; 0.63; 0.9; 1"
+        calcMode="spline"
+        keySplines="0 0 1 1; 0.65 0 0.25 1; 0 0 1 1; 0.65 0 0.25 1; 0 0 1 1; 0.65 0 0.25 1"
+        dur="12s"
+        repeatCount="indefinite"/>
+
+      <!-- Slide 1: ink -->
+      <g>
+        <rect width="220" height="236" fill="#16140f"/>
+        <g transform="translate(186 110)" opacity="0.5">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="44s" repeatCount="indefinite"/>
+            <g stroke="#e7784f" stroke-width="2.2" stroke-linecap="round">
+              <line x1="0" y1="-22" x2="0" y2="22"/>
+              <line x1="-22" y1="0" x2="22" y2="0"/>
+              <line x1="-15.6" y1="-15.6" x2="15.6" y2="15.6"/>
+              <line x1="15.6" y1="-15.6" x2="-15.6" y2="15.6"/>
+            </g>
+          </g>
+        </g>
+        <g font-family="'IBM Plex Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.2" fill="#f3efe6" fill-opacity="0.72">
+          <text x="18" y="38">ASTRAL DEV</text>
+          <text x="202" y="38" text-anchor="end">01</text>
+        </g>
+        <line x1="18" y1="48" x2="202" y2="48" stroke="#f3efe6" stroke-opacity="0.28"/>
+        <g font-family="Georgia, 'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" font-size="26" fill="#f3efe6">
+          <text x="18" y="101">Design &amp;</text>
+          <text x="18" y="130" font-style="italic" fill="#e7784f">engineering</text>
+          <text x="18" y="159">in one place.</text>
+        </g>
+        <line x1="18" y1="196" x2="202" y2="196" stroke="#f3efe6" stroke-opacity="0.28"/>
+        <g font-family="'IBM Plex Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#f3efe6" fill-opacity="0.72">
+          <text x="18" y="216">PORTFOLIO</text>
+          <text x="202" y="216" text-anchor="end">2026</text>
+        </g>
+      </g>
+
+      <!-- Slide 2: paper -->
+      <g transform="translate(220 0)">
+        <rect width="220" height="236" fill="#ece7db"/>
+        <g transform="translate(176 90)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/>
+            <g stroke="#c4451f" stroke-width="1.8" stroke-linecap="round">
+              <line x1="0" y1="-24" x2="0" y2="24"/>
+              <line x1="-24" y1="0" x2="24" y2="0"/>
+              <line x1="-17" y1="-17" x2="17" y2="17"/>
+              <line x1="17" y1="-17" x2="-17" y2="17"/>
+            </g>
+          </g>
+        </g>
+        <g font-family="'IBM Plex Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.2" fill="#6b6457">
+          <text x="18" y="38">SELECTED WORK</text>
+          <text x="202" y="38" text-anchor="end">02</text>
+        </g>
+        <line x1="18" y1="48" x2="202" y2="48" stroke="#16140f" stroke-opacity="0.25"/>
+        <g font-family="Georgia, 'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" font-size="32" fill="#16140f">
+          <text x="18" y="117">Built</text>
+          <text x="18" y="152">in <tspan font-style="italic" fill="#a3371a">public.</tspan></text>
+        </g>
+        <line x1="18" y1="196" x2="202" y2="196" stroke="#16140f" stroke-opacity="0.25"/>
+        <g font-family="'IBM Plex Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#6b6457">
+          <text x="18" y="216">GITHUB</text>
+          <text x="202" y="216" text-anchor="end">OPEN SOURCE</text>
+        </g>
+      </g>
+
+      <!-- Slide 3: vermilion -->
+      <g transform="translate(440 0)">
+        <rect width="220" height="236" fill="#a3371a"/>
+        <g transform="translate(178 163)" opacity="0.2">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="52s" repeatCount="indefinite"/>
+            <g stroke="#f3efe6" stroke-width="2" stroke-linecap="round">
+              <line x1="0" y1="-27" x2="0" y2="27"/>
+              <line x1="-27" y1="0" x2="27" y2="0"/>
+              <line x1="-19.1" y1="-19.1" x2="19.1" y2="19.1"/>
+              <line x1="19.1" y1="-19.1" x2="-19.1" y2="19.1"/>
+            </g>
+          </g>
+        </g>
+        <g font-family="'IBM Plex Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.2" fill="#f3efe6" fill-opacity="0.78">
+          <text x="18" y="38">STACK</text>
+          <text x="202" y="38" text-anchor="end">03</text>
+        </g>
+        <line x1="18" y1="48" x2="202" y2="48" stroke="#f3efe6" stroke-opacity="0.3"/>
+        <g font-family="Georgia, 'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" font-size="28" fill="#f3efe6">
+          <text x="18" y="102">Type,</text>
+          <text x="18" y="132" font-style="italic">logic,</text>
+          <text x="18" y="162">security.</text>
+        </g>
+        <line x1="18" y1="196" x2="202" y2="196" stroke="#f3efe6" stroke-opacity="0.3"/>
+        <g font-family="'IBM Plex Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#f3efe6" fill-opacity="0.78">
+          <text x="18" y="216">FULL STACK · SECURITY</text>
+        </g>
+      </g>
+
+      <!-- Slide 4: duplicate of slide 1 for a seamless loop -->
+      <g transform="translate(660 0)">
+        <rect width="220" height="236" fill="#16140f"/>
+        <g transform="translate(186 110)" opacity="0.5">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="44s" repeatCount="indefinite"/>
+            <g stroke="#e7784f" stroke-width="2.2" stroke-linecap="round">
+              <line x1="0" y1="-22" x2="0" y2="22"/>
+              <line x1="-22" y1="0" x2="22" y2="0"/>
+              <line x1="-15.6" y1="-15.6" x2="15.6" y2="15.6"/>
+              <line x1="15.6" y1="-15.6" x2="-15.6" y2="15.6"/>
+            </g>
+          </g>
+        </g>
+        <g font-family="'IBM Plex Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.2" fill="#f3efe6" fill-opacity="0.72">
+          <text x="18" y="38">ASTRAL DEV</text>
+          <text x="202" y="38" text-anchor="end">01</text>
+        </g>
+        <line x1="18" y1="48" x2="202" y2="48" stroke="#f3efe6" stroke-opacity="0.28"/>
+        <g font-family="Georgia, 'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" font-size="26" fill="#f3efe6">
+          <text x="18" y="101">Design &amp;</text>
+          <text x="18" y="130" font-style="italic" fill="#e7784f">engineering</text>
+          <text x="18" y="159">in one place.</text>
+        </g>
+        <line x1="18" y1="196" x2="202" y2="196" stroke="#f3efe6" stroke-opacity="0.28"/>
+        <g font-family="'IBM Plex Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1" fill="#f3efe6" fill-opacity="0.72">
+          <text x="18" y="216">PORTFOLIO</text>
+          <text x="202" y="216" text-anchor="end">2026</text>
+        </g>
+      </g>
+    </g>
+    </g>
+  </g>
+
+  <!-- Card border -->
+  <rect x="920" y="32" width="220" height="236" fill="none" stroke="#16140f" stroke-width="1.5"/>
 </svg>

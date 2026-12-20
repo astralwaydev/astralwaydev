@@ -11,6 +11,12 @@ Tegal, Indonesia
 ![UI/UX Designer](https://img.shields.io/badge/UI%2FUX%20Designer-DB61A2?style=for-the-badge)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-D29922?style=for-the-badge)
 
+## Today's Edition
+
+[![Gazette front page for @astralwaydev](https://gazette.astralwaydev.workers.dev/u/astralwaydev.svg)](https://gazette.astralwaydev.workers.dev)
+
+<sub>My GitHub profile, printed as a live front page by [Gazette](https://gazette.astralwaydev.workers.dev), an open-source README widget I built. One line of Markdown gets yours too: [github.com/astralwaydev/gazette](https://github.com/astralwaydev/gazette).</sub>
+
 ---
 
 ## About Me
@@ -76,7 +82,8 @@ I'm ASTRAL DEV, a developer and designer from Tegal, Indonesia who enjoys turnin
 ## Let's Connect
 
 - Portfolio: [portfolio.astralwaydev.workers.dev](https://portfolio.astralwaydev.workers.dev)
+- Gazette (live): [gazette.astralwaydev.workers.dev](https://gazette.astralwaydev.workers.dev)
 - GitHub: [@astralwaydev](https://github.com/astralwaydev)
-- Source code: [astralwaydev/portfolio](https://github.com/astralwaydev/portfolio)
+- Source code: [portfolio](https://github.com/astralwaydev/portfolio) · [gazette](https://github.com/astralwaydev/gazette)
 
 > Always learning, always building.
